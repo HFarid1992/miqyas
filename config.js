@@ -4,7 +4,7 @@
    في المتصفح — الصلاحيات كلها محمية على السيرفر (RLS).
 */
 window.APP_CONFIG = {
-  appName: 'مصاريفي',
+  appName: 'مقياس',
   currency: 'ج.م',
   locale: 'ar-EG',
   storage: {

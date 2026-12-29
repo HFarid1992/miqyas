@@ -304,8 +304,8 @@
       sb.innerHTML =
         '<div class="brand">' +
         '<div class="brand-mark">' +
-          '<img class="ico-dark" src="assets/icons/icon-192.png?v=1.17.6" alt="مقياس" width="22" height="22">' +
-          '<img class="ico-light" src="assets/icons/icon-light-192.png?v=1.17.6" alt="" aria-hidden="true" width="22" height="22">' +
+          '<img class="ico-dark" src="assets/icons/icon-192.png?v=1.0.2" alt="مقياس" width="22" height="22">' +
+          '<img class="ico-light" src="assets/icons/icon-light-192.png?v=1.0.2" alt="" aria-hidden="true" width="22" height="22">' +
           '</div>' +
         '<div class="brand-txt"><div class="brand-name">مقياس</div><div class="brand-sub">لوحة المصاريف والدخل</div></div>' +
         themeBtn() +

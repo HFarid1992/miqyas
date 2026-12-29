@@ -732,7 +732,7 @@
       if (withHeader) {
         c.font = '700 22px Cairo, sans-serif';
         c.fillStyle = C_INCOME;
-        c.fillText('مصاريفي — تقرير', PW - PM, y + 22);
+        c.fillText('مقياس — تقرير', PW - PM, y + 22);
         c.font = '500 15px Cairo, sans-serif';
         c.fillStyle = C_MUTED;
         c.fillText(r.rangeLabel + ' · ' + nowStamp(), PW - PM, y + 46);
@@ -742,7 +742,7 @@
       } else {
         c.font = '700 18px Cairo, sans-serif';
         c.fillStyle = C_INCOME;
-        c.fillText('مصاريفي — تقرير', PW - PM, y + 18);
+        c.fillText('مقياس — تقرير', PW - PM, y + 18);
         y += 40;
       }
       return c;

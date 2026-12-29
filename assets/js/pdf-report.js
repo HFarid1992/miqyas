@@ -38,12 +38,12 @@
       function newPage(withHeader) {
         b.newPage();
         if (withHeader) {
-          b.textRight('مصاريفي — تقرير', '700', 15, W - M, M + 4, C_BRAND);
+          b.textRight('مقياس — تقرير', '700', 15, W - M, M + 4, C_BRAND);
           b.textRight(r.rangeLabel + ' · ' + stamp(), '400', 8, W - M, M + 18, C_MUTED);
           b.line(M, M + 26, W - M, M + 26, 0.8, C_LINE);
           y = M + 44;
         } else {
-          b.textRight('مصاريفي — تقرير', '700', 10, W - M, M + 2, C_BRAND);
+          b.textRight('مقياس — تقرير', '700', 10, W - M, M + 2, C_BRAND);
           y = M + 18;
         }
       }
