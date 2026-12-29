@@ -248,3 +248,20 @@ body{color:var(--ink);}
 @media (min-width:861px){
   .mq-menu{display:none;}
 }
+
+/* ---------- تظبيطات الموبايل ---------- */
+@media (max-width:860px){
+  .fab-add#fab{
+    left:12px!important;right:12px!important;transform:none!important;
+    width:auto!important;height:48px!important;border-radius:3px!important;
+    background:var(--ink)!important;display:flex!important;align-items:center;justify-content:center;
+    gap:8px;padding:0 16px;bottom:12px!important;box-shadow:0 8px 24px rgba(21,21,15,.22)!important;
+  }
+  .mq-dial{max-width:170px;}
+  .mq-log{display:flex;flex-direction:column;}
+  .mq-filters{order:2;border-inline-end:0;border-top:1px solid var(--line);}
+  .mq-list{order:1;}
+  .mq-cells{grid-template-columns:1fr 1fr;}
+  .mq-cell .num{font-size:21px;}
+  .mq-tx{grid-template-columns:1fr 92px;}
+}
