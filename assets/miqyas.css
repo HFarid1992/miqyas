@@ -265,3 +265,53 @@ body{color:var(--ink);}
   .mq-cell .num{font-size:21px;}
   .mq-tx{grid-template-columns:1fr 92px;}
 }
+
+/* ---------- الوضع الليلي — نفس اللوحة، ورق فحمي وحبر كريمي ---------- */
+[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0f100c;
+  --surface:#171814;
+  --surface-2:#1e1f1a;
+  --line:#2b2c25;
+  --line-2:#232420;
+  --ink:#f2f1ed;
+  --ink-2:#a9a89d;
+  --ink-3:#7d7c72;
+  --brand:#f2f1ed;
+  --brand-dark:#ffffff;
+  --brand-soft:#232420;
+  --brand-soft-2:#2c2d26;
+  --brand-hover:#ffffff;
+  --brand-ink:#f2f1ed;
+  --on-brand:#15150f;
+  --money-in:#2fbfa4;
+  --income:#2fbfa4;
+  --money-out:#cf4a4a;
+  --expense:#cf4a4a;
+  --legend-expense:#cf4a4a;
+  --danger-soft:#3a1e1e;
+  --warn:#e0b062; --warn-soft:#2f2711;
+  --shadow-sm:none; --shadow-md:none;
+  --body-a:#0f100c; --body-a0:rgba(15,16,12,0);
+  --body-b:#0f100c; --body-b0:rgba(15,16,12,0);
+  --sidebar-bg:#000000;
+  --tabbar-bg:#171814;
+  --card-hover:#1e1f1a;
+  --tile-cash-a:#171814; --tile-cash-b:#171814;
+  --welcome-a:#171814; --welcome-b:#171814;
+  --chart-track:#2b2c25; --chart-grid:#232420;
+  --info:#f2f1ed; --info-soft:#232420;
+  --income-soft:#123029; --income-ink:#2fbfa4;
+  --danger-ink:#f2a3a3; --danger-line:#5a2c2c;
+}
+
+/* الوضع الليلي: النصوص اللي على خلفية فاتحة تفضل غامقة */
+[data-theme="dark"] .btn-primary,
+[data-theme="dark"] .chip.active,
+[data-theme="dark"] .seg-btn.active,
+[data-theme="dark"] .tab.active{color:#15150f}
+[data-theme="dark"] .sidebar .nav-item.active{background:#f2f1ed;color:#15150f}
+[data-theme="dark"] .sidebar .nav-item.active svg{stroke:#15150f}
+[data-theme="dark"] .fab-add#fab{background:#f2f1ed!important;color:#15150f!important}
+[data-theme="dark"] #fab::after{color:#15150f}
+[data-theme="dark"] #fab svg{stroke:#15150f}
